@@ -82,3 +82,28 @@ nav a:hover {
   color: #60a5fa;
   text-decoration: none;
 }
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.project-card {
+  background-color: #111317;
+  border: 1px solid #2e3644;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.project-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #d1d5db;
+}
